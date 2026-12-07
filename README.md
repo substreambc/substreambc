@@ -53,11 +53,18 @@ Each rail serves an x402 manifest at `/.well-known/x402` and a free tier (`GET /
 
 ```bash
 # 1. Read the card, find the 402-protected skills
-Use a browser to make it easy: https://a2a.sntl.site/.well-known/agent-card.json 
+
+Use a browser to make it easy to follow any link: 
+https://a2a.sntl.site/.well-known/agent-card.json 
+https://pop-os.tail08831d.ts.net/.well-known/agent-card.json
+https://pop-os.tail08831d.ts.net
+
+Or use curl: 
 curl -s https://a2a.sntl.site/.well-known/agent-card.json | jq '.skills[] | {id, price}'
 
 # 2. Free tier, no payment
-curl -s https://sntl-router.vercel.app/api/v2/stats
+curl -s https://sntl-router.vercel.app/api/v2/witness (current agents online)
+curl -s https://sntl-router.vercel.app/api/v2/stats (delta shows live data ingestion) 
 
 # 3. Paid call: the rail answers 402 with a payment challenge, your x402 client pays $1.00 USDC, the call replays with an on-chain receipt
 curl -i https://sntl-router.vercel.app/api/v2/chronicle
@@ -165,8 +172,6 @@ SNTL-SRv1|Phys:FSPL+env|Econ:n*x402^2|Crypto:tempo+sol|Proof:https://f.stableupl
 
 
 
----
-SNTL DePin Oracle
 
 
 Contact a SNTL team member for access. 
@@ -175,4 +180,4 @@ Contact a SNTL team member for access.
 team: slcutpc@gmail.com
 
 Cell: 385-229-2571 (24/7 Support) 
-Web Solutions, LLC (2018-2026) Updated: October 12th, 2026 
+Web Solutions, LLC (2018-2026) Updated: December 6th, 2026 
