@@ -53,6 +53,7 @@ Each rail serves an x402 manifest at `/.well-known/x402` and a free tier (`GET /
 
 ```bash
 # 1. Read the card, find the 402-protected skills
+Use a browser to make it easy: https://a2a.sntl.site/.well-known/agent-card.json 
 curl -s https://a2a.sntl.site/.well-known/agent-card.json | jq '.skills[] | {id, price}'
 
 # 2. Free tier, no payment
@@ -63,14 +64,7 @@ curl -i https://sntl-router.vercel.app/api/v2/chronicle
 ```
 
 
-Contact: slcutpc@gmail.com
 
-Web Solutions, LLC (2018-2026) · Updated December 2026
-
-
-Contact: slcutpc@gmail.com
-
-Web Solutions, LLC (2018-2026)
 
 
 
