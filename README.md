@@ -29,7 +29,7 @@ Sybil attacks are the #1 security concern in DePIN. SNTL v4.0.0 is a determinist
 2. **The A2A rail: 90+ endpoints of AI-enhanced on-chain intel**: anomaly detection, threat heuristics, yield-loss and yield-recovery attribution, hotspot configuration and location, delivered pay-per-call in USDC on Solana and Base with an on-chain receipt per response.
 3. **World State Chronicle**: a deterministic spatiotemporal record of reality events (space, time, and power chains) cross-chain correlated across Solana, Helium, Hivemapper, and DIMO, binding blockchain activity (lat/long + time, H3 resolution) to real economic events.
 4. **Datalake oracle with SQL for agents**: read-only SQL `SELECT` over the AI-classified datalake (831K+ events, over a year of on-chain history), pay-per-record, `LIMIT 1` single-row reads included.
-5. **Spatiotemporal Agent ID**: UID, RSSI, wallet, and SIWX anchored birth record minted as a cNFT, with a cryptographic death key (no admin backdoors, no recovery phrases) and free on-chain verification for life.
+5. **Spatiotemporal Agent ID**: UID, RSSI, wallet, and SIWX anchored birth record minted as a cNFT (no admin backdoors, no recovery phrases) and free on-chain verification for life.
 
 ## Settlement rails
 
