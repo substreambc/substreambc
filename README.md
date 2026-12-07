@@ -10,18 +10,7 @@
 website: https://sntl.site
 
  
- <img width="1366" height="768" alt="Screenshot of SNTL Globe Ecosystem Earth" src="https://github.com/user-attachments/assets/5dbe3bfa-592e-4956-b2f6-9a30dfb1085a" />
-
-
-![settled via x402](https://img.shields.io/badge/settled_via-x402-E8B04B) ![Solana](https://img.shields.io/badge/Solana-mainnet-14F195) ![Base](https://img.shields.io/badge/Base-mainnet-0052FF) ![protocol A2A](https://img.shields.io/badge/protocol-A2A-3B82F6) ![MCP](https://img.shields.io/badge/MCP-ready-8A63D2) ![endpoints](https://img.shields.io/badge/endpoints-80+-x402-metered-2ea44f)
-
-
-
-
-
-
-
-
+ 
 <img width="1366" height="768" alt="Screenshot of SNTL Globe Ecosystem Earth" src="https://github.com/user-attachments/assets/5dbe3bfa-592e-4956-b2f6-9a30dfb1085a" />
 
 Sybil attacks are the #1 security concern in DePIN. SNTL v4.0.0 is a deterministic, machine-to-machine intelligence oracle that anchors DePIN data in physical reality and sells it to agents over x402.
