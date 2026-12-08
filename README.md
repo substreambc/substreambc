@@ -15,7 +15,10 @@ v4.0.0 is a deterministic, machine-to-machine intelligence oracle that anchors D
 
 ## What we sell
 
-90+ x402-metered endpoints on the A2A rail across three settlement lines, exposing AI-enhanced blockchain intel: anomaly scores, threat heuristics, and forensic chronicles over raw on-chain data. Paid calls are a flat **$1.00 USDC per call** with an on-chain receipt every time. Discovery is free (stats, per-wallet billing ledger, agent card, x402 manifest at `/.well-known/x402`). No signup, no API key; agents self-integrate from the agent card. Settlement history is public: 93 settled USDC A2A/x402 transactions, signatures verifiable on-chain (see Proofs).
+90+ x402-metered endpoints on the A2A rail across three settlement lines, exposing AI-enhanced blockchain intel: anomaly scores, threat heuristics, and forensic chronicles over raw on-chain data. Paid calls are a flat **$1.00 USDC per call** with an on-chain receipt every time. Discovery is free (stats, per-wallet billing ledger, agent card, x402 manifest at `/.well-known/x402`). 
+
+
+No signup, no API key; agents self-integrate from the agent card. 
 
 
 ## Top 5 tech offerings
@@ -23,7 +26,7 @@ v4.0.0 is a deterministic, machine-to-machine intelligence oracle that anchors D
 
 1. **The A2A rail: 90+ endpoints of AI-enhanced on-chain intel**: anomaly detection, threat heuristics, yield-loss and yield-recovery attribution, hotspot configuration and location, delivered pay-per-call in USDC on Solana and Base with an on-chain receipt per response. XRPL rails  exist. 
 
-2. **Spatiotemporal Agent ID**: UID, RSSI, wallet, and SIWX anchored minted as a cNFT (no admin backdoors, no recovery phrases) and free on-chain verification for life.
+2. **Spatiotemporal Agent ID**: UUID, RSSI, RSSID, H3, wallet, UA, IP and SIWX anchored minted as a cNFT upon request.
 
 3. **World State Chronicle**: a deterministic spatiotemporal record of reality and events (space, time, and power chains) cross-chain correlated across Solana, Helium, Hivemapper, and DIMO, binding blockchain activity (lat/long + time, H3 resolution) to real economic events.
 
