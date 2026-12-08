@@ -1,7 +1,7 @@
 ![settled via x402](https://img.shields.io/badge/settled_via-x402-E8B04B) ![Solana](https://img.shields.io/badge/Solana-mainnet-14F195) ![Base](https://img.shields.io/badge/Base-mainnet-0052FF) ![protocol A2A](https://img.shields.io/badge/protocol-A2A-3B82F6) 
 
 
-# ⚡ DePIN 
+# ⚡ SNTL DePIN 
 
 website: https://sntl.site
 
