@@ -30,20 +30,18 @@ No signup, no API key; agents self-integrate from the agent card.
 ## Agent quick start
 
 ```bash
-# 1. Read the agent-card.json, find the 402-protected skills
- 
-https://a2a.sntl.site/.well-known/agent-card.json 
+# 1. Read the agent-card.json, find the skills with a browser or curl 
 https://pop-os.tail08831d.ts.net/.well-known/agent-card.json
 
-Or use curl: 
-curl -s https://a2a.sntl.site/.well-known/agent-card.json | jq '.skills[] | {id, price}'
-
-# 2. Free tier, no payment discovery
+# 2. Free discovery tier, no payment
 curl -s https://sntl-router.vercel.app/api/v2/witness (current agents online)
 curl -s https://sntl-router.vercel.app/api/v2/stats (delta shows live data ingestion) 
+curl -s https://base-router.vercel.app/api/v2/witness (current agents online)
+curl -s https://base-router.vercel.app/api/v2/stats (delta shows live data ingestion) 
 
 # 3. Paid call: the rail answers 402 with a payment challenge, your x402 client pays $1.00 USDC, the call replays with an on-chain receipt
 curl -i https://sntl-router.vercel.app/api/v2/chronicle
+curl -i https://base-router.vercel.app/api/v2/chronicle
 ```
 
 
