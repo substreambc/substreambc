@@ -62,12 +62,12 @@ REPEATABLE TESTS AND PROOFS
 
 ---
 
-### 1.2 Economic Invariant: Quadratic Cost Scaling
+### Economic Invariant: Quadratic Cost Scaling
 
 **Result:** There exists a scale `n*` beyond which adversarial reward does not exist.
 ---
 
-### 1.3 Cryptographic Invariant: On-Chain Receipted Validation
+### Cryptographic Invariant: On-Chain Receipted Validation
 
 Every verdict is anchored by:
 
@@ -77,7 +77,7 @@ Every verdict is anchored by:
 
 **Constraint:** A verdict cannot be contested without contesting the corresponding on-chain receipt. 
 
-## 2. Proof Bundle
+## Proof Bundle
 
 - **SHA-256:** `f15c2515e3f2c4d1a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a`
 - **Full artifact URL:** [https://f.stableupload.dev/pj7k93bxk8/sntl-proof-bundle-2026-08-19.json](https://f.stableupload.dev/pj7k93bxk8/sntl-proof-bundle-2026-08-19.json)
@@ -86,15 +86,11 @@ Every verdict is anchored by:
 
 ---
 
-## 3. On-Chain Memo
+## On-Chain Memo
 
 Recorded in Tempo transaction `0x9032130060d92802d054583d264a0f5f36ae11a6f908a86fe984da839cfe4646`:
 
-```text
-SNTL-SRv1|Phys:FSPL+env|Econ:n*x402^2|Crypto:tempo+sol|Proof:https://f.stableupload.dev/pj7k93bxk8/sntl-proof-bundle-2026-08-19.json
-```
 
----
 
 
 
@@ -103,5 +99,5 @@ team: slcutpc@gmail.com
 Cell: 385-229-2571 (24/7 Support) 
 Web Solutions, LLC (2018-2026) 
 
-
+Brandon SNTL 
 Updated: December 8th, 2026 
