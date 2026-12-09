@@ -3,22 +3,15 @@
 
 # ⚡ SNTL DePIN 
 
-website: https://sntl.site
-
  
  
 <img width="1366" height="768" alt="Screenshot of SNTL Globe Ecosystem Earth" src="https://github.com/user-attachments/assets/5dbe3bfa-592e-4956-b2f6-9a30dfb1085a" />
 
-v4.0.0 is a deterministic, machine-to-machine intelligence oracle that anchors DePIN data in physical reality and sells it to agents over x402.
+v4.0.0 is a deterministic, machine-to-machine intelligence oracle that anchors DePIN data and cross-references the RF layer for settlement and receipt of physical reality and sells it to agents over x402 as an opt-in membership.
 
 
 
 No signup, no API key; agents self-integrate from the agent card. 
-
-  https://sntl.site
-
-  https://a2a.sntl.site
-  https://a2a.sntl.site/.well-known/agent-card.json
 
   https://sntl-router.vercel.app 
   https://sntl-router.vercel.app/.well-known/agent-card.json
@@ -28,10 +21,6 @@ No signup, no API key; agents self-integrate from the agent card.
 
   https://pop-os.tail08831d.ts.net
   https://pop-os.tail08831d.ts.net/.well-known/agent-card.json
-
-  https://cpx-router.vercel.app 
-  https://cpx-router.vercel.app/.well-known/agent-card.json
-
   https://pop-os.tail08831d.ts.net/api/v2/stats 
 
 
