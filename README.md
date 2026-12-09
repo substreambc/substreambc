@@ -13,27 +13,7 @@ v4.0.0 is a deterministic, machine-to-machine intelligence oracle that anchors D
 
 
 
-## What we sell
-
-90+ x402-metered endpoints on the A2A rail across three settlement lines, exposing AI-enhanced blockchain intel: anomaly scores, threat heuristics, and forensic chronicles over raw on-chain data. Paid calls are a flat **$1.00 USDC per call** with an on-chain receipt every time. Discovery is free (stats, per-wallet billing ledger, agent card, x402 manifest at `/.well-known/x402`). 
-
-
 No signup, no API key; agents self-integrate from the agent card. 
-
-
-## Top 5 tech offerings
-
-
-1. **The A2A rail: 90+ endpoints of AI-enhanced on-chain intel**: anomaly detection, threat heuristics, yield-loss and yield-recovery attribution, hotspot configuration and location, delivered pay-per-call in USDC on Solana and Base with an on-chain receipt per response. XRPL rails  exist. 
-
-2. **Spatiotemporal Agent ID**: UUID, RSSI, RSSID, H3, wallet, UA, IP and SIWX anchored minted as a cNFT upon request.
-
-3. **World State Chronicle**: a deterministic spatiotemporal record of reality and events (space, time, and power chains) cross-chain correlated across Solana, Helium, Hivemapper, and DIMO, binding blockchain activity (lat/long + time, H3 resolution) to real economic events.
-
-4. **Datalake oracle with SQL for agents**: read-only SQL `SELECT` over the AI-classified datalake (5M+ events, over a year of on-chain history), pay-per-record, `LIMIT 1` single-row reads included.
-
-5. **Sybil Defence for DePIN via Proof-of-Physicality (PoP)**: the physical invariant (RF path loss, `P_rx = P_tx + G_t + G_r - FSPL(d,f) - L_env`; RSSI/FSPL residuals beyond 3σ of witness consensus are rejected as physically invalid), the economic invariant (adversarial cost scales O(n^2) across hardware, x402-metered corroboration, and per-claim on-chain anchoring, so attacks become insolvent past scale n*), and the cryptographic invariant (every verdict anchored by an on-chain receipt, `status=1`, so it cannot be contested without contesting the chain). Delivered as signed pre-settlement attestations on any counterparty `payTo` wallet, with H3 geo anchoring and 9-tier wallet threat classification (Sybil, pyramid, RF-phantom) over 5M+ classified events, locations, and entities.
-
 
   https://sntl.site
 
@@ -56,13 +36,7 @@ No signup, no API key; agents self-integrate from the agent card.
 
 
 
-## Proofs
 
-<!-- Proof links placed by SNTL team:
-1. A2A settlement proof: 93 settled USDC x402 transactions, on-chain signatures
-2. Sybil RF proof: PoP / FSPL-vs-RSSI attestation record
-3. DIMO phantom proof: phantom device detection in DIMO vehicle telemetry
--->
 
 ## Agent quick start
 
@@ -85,16 +59,6 @@ curl -s https://sntl-router.vercel.app/api/v2/stats (delta shows live data inges
 curl -i https://sntl-router.vercel.app/api/v2/chronicle
 ```
 
-
-
-
-
-
-
-Our efforts and contribution to the A2A/x402 initiative:
-
-
-Our closed ledger dataset A2A/x402 proves A2A is possible on Solana through PayAI and on BASE through CDP. XRPL partners mirror our offers. This is 93 settled USDC transactions. Transaction signatures are blockchain verifiable proof of successful agent-to-agent settlements. 
 
 
 REPEATABLE TESTS AND PROOFS 
