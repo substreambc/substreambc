@@ -41,9 +41,8 @@ No signup, no API key; agents self-integrate from the agent card.
 ## Agent quick start
 
 ```bash
-# 1. Read the card, find the 402-protected skills
-
-Use a browser to make it easy to follow any link: 
+# 1. Read the agent-card.json, find the 402-protected skills
+ 
 https://a2a.sntl.site/.well-known/agent-card.json 
 https://pop-os.tail08831d.ts.net/.well-known/agent-card.json
 https://pop-os.tail08831d.ts.net
