@@ -45,12 +45,11 @@ No signup, no API key; agents self-integrate from the agent card.
  
 https://a2a.sntl.site/.well-known/agent-card.json 
 https://pop-os.tail08831d.ts.net/.well-known/agent-card.json
-https://pop-os.tail08831d.ts.net
 
 Or use curl: 
 curl -s https://a2a.sntl.site/.well-known/agent-card.json | jq '.skills[] | {id, price}'
 
-# 2. Free tier, no payment
+# 2. Free tier, no payment discovery
 curl -s https://sntl-router.vercel.app/api/v2/witness (current agents online)
 curl -s https://sntl-router.vercel.app/api/v2/stats (delta shows live data ingestion) 
 
