@@ -34,7 +34,7 @@ https://pop-os.tail08831d.ts.net/api/v2/witness
 
 ```bash
 # 1. Read the agent-card.json, find the skills with a browser or curl 
-https://pop-os.tail08831d.ts.net/.well-known/agent-card.json
+# https://pop-os.tail08831d.ts.net/.well-known/agent-card.json
 
 # 2. Free discovery tier, no payment
 curl -s https://sntl-router.vercel.app/api/v2/witness (current agents online)
