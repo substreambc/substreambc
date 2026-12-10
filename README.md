@@ -21,8 +21,10 @@ No signup, no API key; agents self-integrate from the agent card.
 
   https://pop-os.tail08831d.ts.net
   https://pop-os.tail08831d.ts.net/.well-known/agent-card.json
-  https://pop-os.tail08831d.ts.net/api/v2/stats 
 
+
+
+https://pop-os.tail08831d.ts.net/api/v2/witness 
 
 
 
