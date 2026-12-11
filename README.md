@@ -1,10 +1,10 @@
 ![settled via x402](https://img.shields.io/badge/settled_via-x402-E8B04B) ![Solana](https://img.shields.io/badge/Solana-mainnet-14F195) ![Base](https://img.shields.io/badge/Base-mainnet-0052FF) ![protocol A2A](https://img.shields.io/badge/protocol-A2A-3B82F6) 
 
 
-# ⚡ SNTL DePIN Oracle goes Open Source? 
+# ⚡ SNTL DePIN Oracle 
 
  
-Dev or beta-test? It is possible to clone or host a full or partial SNTL node now. lmk  
+Dev or beta-test? It is possible to clone or host a full or partial SNTL node now.
 
 <img width="1366" height="768" alt="Screenshot of SNTL Globe Ecosystem Earth" src="https://github.com/user-attachments/assets/5dbe3bfa-592e-4956-b2f6-9a30dfb1085a" />
 
@@ -13,21 +13,6 @@ v4.0.0 is a deterministic, machine-to-machine intelligence oracle that anchors D
 
 
 No signup, no API key; agents self-integrate from the agent card. 
-
-  https://sntl-router.vercel.app 
-  https://sntl-router.vercel.app/.well-known/agent-card.json
-  
-  https://base-router.vercel.app
-  https://base-router.vercel.app/.well-known/agent-card.json
-
-  https://pop-os.tail08831d.ts.net
-  https://pop-os.tail08831d.ts.net/.well-known/agent-card.json
-
-
-
-https://pop-os.tail08831d.ts.net/api/v2/witness 
-
-
 
 
 ## Agent quick start
