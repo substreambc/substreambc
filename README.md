@@ -4,7 +4,7 @@
 # ⚡ SNTL DePIN Oracle 
 
  
-Dev or beta-test? It is possible to clone or host a full or partial SNTL node now.
+
 
 <img width="1366" height="768" alt="Screenshot of SNTL Globe Ecosystem Earth" src="https://github.com/user-attachments/assets/5dbe3bfa-592e-4956-b2f6-9a30dfb1085a" />
 
