@@ -33,74 +33,46 @@ https://pop-os.tail08831d.ts.net/api/v2/witness
 ## Agent quick start
 
 ```bash
-# 1. Read the agent-card.json, find the skills with a browser or curl 
-# https://pop-os.tail08831d.ts.net/.well-known/agent-card.json
+# 1. Read the agent-card.json, find the skills  
+# Agent Attestation Rail
+curl -s https://pop-os.tail08831d.ts.net/.well-known/agent-card.json
+# SNTL Router (Soalana)  
+curl -s https://sntl-router.vercel.app/.well-known/agent-card.json
+# BASE router 
+curl -s https://base-router.vercel.app/.well-known/agent-card.json
 
-# 2. Free discovery tier, no payment
-curl -s https://sntl-router.vercel.app/api/v2/witness (current agents online)
-curl -s https://sntl-router.vercel.app/api/v2/stats (delta shows live data ingestion) 
-curl -s https://base-router.vercel.app/api/v2/witness (current agents online)
-curl -s https://base-router.vercel.app/api/v2/stats (delta shows live data ingestion) 
 
-# 3. Paid call: the rail answers 402 with a payment challenge, your x402 client pays $1.00 USDC, the call replays with an on-chain receipt
-curl -i https://sntl-router.vercel.app/api/v2/chronicle
-curl -i https://base-router.vercel.app/api/v2/chronicle
+# 2. Free discovery tier, no payment, no api key
+# Agent Attestation Rail (All agents online now)
+curl -s https://pop-os.tail08831d.ts.net/api/v2/witness
+# SNTL Router (Datalake stats) 
+curl -s https://sntl-router.vercel.app/api/v2/stats  
+# BASE Router (Datalake stats) 
+curl -s https://base-router.vercel.app/api/v2/stats  
+
+# 3. Paid calls: the rail answers 402 with a payment challenge on all paid endpoints, your x402 client pays $1.00 USDC, the call replays with an on-chain receipt for the data record
+# ~90 paid endpoints
 ```
 
 
 
 REPEATABLE TESTS AND PROOFS 
 
-# Triple-Invariant Sybil Resistance Constraint — Verification Record
-
-
-**Document ID:** SNTL-SRv1  
-**Date:** 2026-08-22  
-**Scope:** Engineering verification record
-
----
 **Constraint:** A software-only adversary cannot replicate thermodynamic noise floors or path-loss gradients across multiple independent witnesses. Reported RSSI values inconsistent with the FSPL model beyond threshold are rejected as physics violations. Sybil resistance is one constraint enforced at three layers that reinforce each other: an adversary must simultaneously defeat physics, economics, and cryptography, and failing any one collapses the attack.
-
-**Detection:** SNTL flags any RSSI/FSPL residual exceeding `3σ` from the witness consensus mean.
-
----
-
-### Economic Invariant: Quadratic Cost Scaling
-
-**Result:** There exists a scale `n*` beyond which adversarial reward does not exist.
----
-
-### Cryptographic Invariant: On-Chain Receipted Validation
-
-Every verdict is anchored by:
-
-- A payment transaction (x402 or MPP)
-- An on-chain receipt with `status=1`
-- A signed memo containing the formula and proof link
-
-**Constraint:** A verdict cannot be contested without contesting the corresponding on-chain receipt. 
 
 ## Proof Bundle
 
-- **SHA-256:** `f15c2515e3f2c4d1a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a`
-- **Full artifact URL:** [https://f.stableupload.dev/pj7k93bxk8/sntl-proof-bundle-2026-08-19.json](https://f.stableupload.dev/pj7k93bxk8/sntl-proof-bundle-2026-08-19.json)
-- **Artifact filename:** `sntl-proof-bundle-2026-08-19.json`
-- **Retention:** Until `2027-02-15`
-
----
+https://f.stableupload.dev/pj7k93bxk8/sntl-proof-bundle-2026-08-19.json
 
 ## On-Chain Memo
 
 Recorded in Tempo transaction `0x9032130060d92802d054583d264a0f5f36ae11a6f908a86fe984da839cfe4646`:
 
 
-
-
-
 team: slcutpc@gmail.com
 
-Cell: 385-229-2571 (24/7 Support) 
-Web Solutions, LLC (2018-2026) 
+Call: 385-229-2571 (24/7 Support) 
+Web Solutions, LLC 
 
 Brandon SNTL 
 Updated: December 8th, 2026 
