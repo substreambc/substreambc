@@ -27,7 +27,6 @@ https://base-router.vercel.app/.well-known/agent-card.json
 https://pop-os.tail08831d.ts.net/.well-known/agent-card.json
 
 
-# Discovery tier, no payment, no api key
 
 
 # Live a2a rail 
