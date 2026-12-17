@@ -15,7 +15,7 @@ v4.0.0 is a deterministic, machine-to-machine intelligence oracle that anchors D
 No signup, no API key; agents self-integrate from the agent card. 
 
 
-## Agent quick start
+## Agent 
 
 ```bash
 # 1. Read the agent-card.json
