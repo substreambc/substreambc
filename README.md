@@ -37,6 +37,7 @@ curl -s https://base-router.vercel.app/api/v2/stats
 
 # 3. Paid calls: the rail answers 402 with a payment challenge on all paid endpoints, your x402 client pays $1.00 USDC, the call replays with an on-chain receipt for the data record
 # ~90 paid endpoints
+https://a2a.sntl.site (Solana and Base) 
 ```
 
 
@@ -60,4 +61,4 @@ Call: 385-229-2571 (24/7 Support)
 Web Solutions, LLC 
 
 Brandon SNTL 
-Updated: December 8th, 2026 
+Updated: December 16th, 2026 
