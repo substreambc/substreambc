@@ -9,58 +9,45 @@
 <img width="1366" height="768" alt="Screenshot of SNTL Globe Ecosystem Earth" src="https://github.com/user-attachments/assets/5dbe3bfa-592e-4956-b2f6-9a30dfb1085a" />
 --> 
 
-v4.0.0 is an oracle anchoring DePIN data for sale a2a over x402 (1 year history datalake ~5M tx)
+SNTL is an oracle anchoring DePIN data for sale a2a over x402 (1 year history datalake ~5M tx)
 
 
+Agents integrate from the agent cards
 
-No signup, no API key; agents self-integrate from the agent card. 
+
+No signup, no API key
 
 
 ## Agent 
 
-```bash
-# 1. Read the agent-card.json
-# Agent attestation rail
-curl -s https://pop-os.tail08831d.ts.net/.well-known/agent-card.json
+
 # SNTL router (Solana)  
-curl -s https://sntl-router.vercel.app/.well-known/agent-card.json
+https://sntl-router.vercel.app/.well-known/agent-card.json
 # Base router 
-curl -s https://base-router.vercel.app/.well-known/agent-card.json
+https://base-router.vercel.app/.well-known/agent-card.json
+# Agent attestation rail
+https://pop-os.tail08831d.ts.net/.well-known/agent-card.json
 
 
-# 2. Free discovery tier, no payment, no api key
+# Discovery tier, no payment, no api key
 
-# Agent Attestation Rail (All agents online now)
-curl -s https://pop-os.tail08831d.ts.net/api/v2/witness
-# Live SSE
-curl -s https://pop-os.tail08831d.ts.net/api/v2/stream
+
+# Live a2a rail 
+https://pop-os.tail08831d.ts.net/api/v2/witness
+# Live a2a feed
+https://pop-os.tail08831d.ts.net/api/v2/stream
+
+
+## Operator
+
 
 # SNTL Router (Datalake) 
-curl -s https://sntl-router.vercel.app  
+https://sntl-router.vercel.app  
 # Base Router (Datalake) 
-curl -s https://base-router.vercel.app  
-
-# 3. Paid calls x402 $1.00 USDC
-# ~90 paid endpoints
-https://a2a.sntl.site (Solana and Base) 
-```
+https://base-router.vercel.app  
 
 
 
-REPEATABLE TESTS AND PROOFS 
-
-**Constraint:** A software-only adversary cannot replicate thermodynamic noise floors or path-loss gradients across multiple independent witnesses. Reported RSSI values inconsistent with the FSPL model beyond threshold are rejected as physics violations. Sybil resistance is one constraint enforced at three layers that reinforce each other: an adversary must simultaneously defeat physics, economics, and cryptography, and failing any one collapses the attack.
-
-## Proof Bundle
-
-https://f.stableupload.dev/pj7k93bxk8/sntl-proof-bundle-2026-08-19.json
-
-## On-Chain Memo
-
-Recorded in Tempo transaction `0x9032130060d92802d054583d264a0f5f36ae11a6f908a86fe984da839cfe4646`:
-
-
-team: slcutpc@gmail.com
-
-Call: 385-229-2571 (24/7 Support) 
-Web Solutions, LLC 
+slcutpc@gmail.com
+385-229-2571 (24/7 Support) 
+SNTL Web Solutions, LLC 
