@@ -3,11 +3,9 @@
 
 # ⚡ SNTL DePIN Oracle 
 
- 
+ <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/55df2138-ea17-4013-ad86-833c09e6cb91" />
 
-<!--
-<img width="1366" height="768" alt="Screenshot of SNTL Globe Ecosystem Earth" src="https://github.com/user-attachments/assets/5dbe3bfa-592e-4956-b2f6-9a30dfb1085a" />
---> 
+
 
 SNTL is an oracle anchoring DePIN data for sale a2a over x402 (1 year history datalake ~5M tx)
 
