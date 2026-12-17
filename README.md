@@ -9,7 +9,7 @@
 <img width="1366" height="768" alt="Screenshot of SNTL Globe Ecosystem Earth" src="https://github.com/user-attachments/assets/5dbe3bfa-592e-4956-b2f6-9a30dfb1085a" />
 --> 
 
-v4.0.0 is a deterministic, machine-to-machine intelligence oracle that anchors DePIN data for sale to agents over x402.
+v4.0.0 is an oracle anchoring DePIN data for sale a2a over x402. 
 
 
 
@@ -64,6 +64,3 @@ team: slcutpc@gmail.com
 
 Call: 385-229-2571 (24/7 Support) 
 Web Solutions, LLC 
-
-Brandon SNTL 
-Updated: December 17th, 2026 
