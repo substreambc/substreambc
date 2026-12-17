@@ -6,7 +6,7 @@
  
 
 
-<img width="1366" height="768" alt="Screenshot of SNTL Globe Ecosystem Earth" src="https://github.com/user-attachments/assets/5dbe3bfa-592e-4956-b2f6-9a30dfb1085a" />
+<!img width="1366" height="768" alt="Screenshot of SNTL Globe Ecosystem Earth" src="https://github.com/user-attachments/assets/5dbe3bfa-592e-4956-b2f6-9a30dfb1085a" />
 
 v4.0.0 is a deterministic, machine-to-machine intelligence oracle that anchors DePIN data and cross-references the RF layer for settlement and receipt of physical reality and sells it to agents over x402 as an opt-in membership.
 
