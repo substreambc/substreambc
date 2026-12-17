@@ -18,24 +18,28 @@ No signup, no API key; agents self-integrate from the agent card.
 ## Agent quick start
 
 ```bash
-# 1. Read the agent-card.json, find the skills  
-# Agent Attestation Rail
+# 1. Read the agent-card.json
+# Agent attestation rail
 curl -s https://pop-os.tail08831d.ts.net/.well-known/agent-card.json
-# SNTL Router (Soalana)  
+# SNTL router (Solana)  
 curl -s https://sntl-router.vercel.app/.well-known/agent-card.json
-# BASE router 
+# Base router 
 curl -s https://base-router.vercel.app/.well-known/agent-card.json
 
 
 # 2. Free discovery tier, no payment, no api key
+
 # Agent Attestation Rail (All agents online now)
 curl -s https://pop-os.tail08831d.ts.net/api/v2/witness
-# SNTL Router (Datalake stats) 
-curl -s https://sntl-router.vercel.app/api/v2/stats  
-# BASE Router (Datalake stats) 
-curl -s https://base-router.vercel.app/api/v2/stats  
+# Live SSE
+curl -s https://pop-os.tail08831d.ts.net/api/v2/stream
 
-# 3. Paid calls: the rail answers 402 with a payment challenge on all paid endpoints, your x402 client pays $1.00 USDC, the call replays with an on-chain receipt for the data record
+# SNTL Router (Datalake) 
+curl -s https://sntl-router.vercel.app  
+# Base Router (Datalake) 
+curl -s https://base-router.vercel.app  
+
+# 3. Paid calls x402 $1.00 USDC
 # ~90 paid endpoints
 https://a2a.sntl.site (Solana and Base) 
 ```
@@ -61,4 +65,4 @@ Call: 385-229-2571 (24/7 Support)
 Web Solutions, LLC 
 
 Brandon SNTL 
-Updated: December 16th, 2026 
+Updated: December 17th, 2026 
