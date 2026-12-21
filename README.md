@@ -38,6 +38,6 @@ https://pop-os.tail08831d.ts.net/api/v2/stream
 
 #
 
-### slcutpc@gmail.com
-### 385-229-2571 (24/7 Support) 
-### SNTL Web Solutions, LLC 
+#### slcutpc@gmail.com
+#### 385-229-2571 (24/7 Support) 
+#### SNTL Web Solutions, LLC 
