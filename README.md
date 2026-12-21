@@ -20,7 +20,7 @@ No signup, no API key
 https://sntl-router.vercel.app
 https://sntl-router.vercel.app/.well-known/agent-card.json
 ### Base router 
-https://sntl-router.vercel.app
+https://base-router.vercel.app
 https://base-router.vercel.app/.well-known/agent-card.json
 ### Attestation rail
 https://pop-os.tail08831d.ts.net
