@@ -11,7 +11,7 @@ SNTL is an oracle anchoring DePIN data for sale a2a over x402 (1 year history da
 
 
 
-No signup, no API key
+# No signup, no API key
 
 
 
