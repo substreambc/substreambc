@@ -7,7 +7,7 @@
 
 
 
-SNTL is an oracle anchoring DePIN data for sale a2a over x402 (1 year history datalake ~5M tx)
+## SNTL is an oracle anchoring DePIN data for sale a2a over x402 (1 year history datalake ~5M tx)
 
 
 
