@@ -49,7 +49,6 @@ A coherent family of public reference implementations for x402 and a2a rails.
 
 
 
-Proof projects, patterns,	and web3 principles: 
 
 
 ## SNTL Reference Implementations
@@ -61,15 +60,6 @@ A family of public reference implementations for x402 and A2A rails.
 - [sntl-gift-rail](https://github.com/substreambc/sntl-gift-rail) — Demonstrate value before payment.
 - [sntl-anchor](https://github.com/substreambc/sntl-anchor) — Preserve independently verifiable evidence.
 - [sntl-receipt](https://github.com/substreambc/sntl-receipt) — Verify receipts offline using independently trusted checkpoints.
-
-| Repository | Pinned | README |
-|---|---|---|
-| sntl-watch | ✓ | ✓ |
-| x402rail-a2a | ✓ | — |
-| sntl-gift-rail | ✓ | ✓ |
-| sntl-anchor | ✓ | ✓ |
-| sntl-receipt | ✓ | — |
-| sntl-monitor | — | ✓ |
 
 #
 
