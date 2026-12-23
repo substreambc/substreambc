@@ -63,6 +63,15 @@ https://github.com/substreambc/sntl-monitor -	Continuously measure operational h
 
 https://github.com/substreambc/sntl-anchor -	Preserve independently verifiable evidence.
 
+| Repository | Pinned | README |
+|---|---|---|
+| sntl-watch | ✓ | ✓ |
+| x402rail-a2a | ✓ | — |
+| sntl-gift-rail | ✓ | ✓ |
+| sntl-anchor | ✓ | ✓ |
+| sntl-receipt | ✓ | — |
+| sntl-monitor | — | ✓ |
+
 #
 
 #### slcutpc@gmail.com
