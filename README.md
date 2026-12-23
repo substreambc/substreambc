@@ -30,14 +30,32 @@ https://pop-os.tail08831d.ts.net
 https://pop-os.tail08831d.ts.net/.well-known/agent-card.json
 
 
-
+#
 
 ### Live a2a rail 
 https://pop-os.tail08831d.ts.net/api/v2/witness
 ### Live a2a feed
 https://pop-os.tail08831d.ts.net/api/v2/stream
 
+#
 
+
+A ccoherent family of public reference implementations for x402 and a2a rails.
+
+
+Proof projects	and principles
+
+
+sntl-gift-rail	Demonstrate value before payment.
+
+
+sntl-watch	Independently observe and verify.
+
+
+sntl-monitor	Continuously measure operational health.
+
+
+sntl-anchor	Preserve independently verifiable evidence.
 
 #
 
