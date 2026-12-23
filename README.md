@@ -15,7 +15,7 @@ https://sntl.site
 
 
 
-### No signup, no API key
+No signup, no API key
 
 #
 
