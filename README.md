@@ -45,7 +45,7 @@ https://pop-os.tail08831d.ts.net/api/v2/stream
 #
 
 
-A ccoherent family of public reference implementations for x402 and a2a rails.
+A coherent family of public reference implementations for x402 and a2a rails.
 
 
 
