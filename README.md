@@ -49,19 +49,19 @@ A ccoherent family of public reference implementations for x402 and a2a rails.
 
 
 
-Proof projects	and principles
+Proof projects, patterns,	and web3 principles: 
 
 
-sntl-gift-rail	Demonstrate value before payment.
+https://github.com/substreambc/sntl-gift-rail -	Demonstrate value before payment.
 
 
-sntl-watch	Independently observe and verify.
+https://github.com/substreambc/sntl-watch -	Independently observe and verify.
 
 
-sntl-monitor	Continuously measure operational health.
+https://github.com/substreambc/sntl-monitor -	Continuously measure operational health.
 
 
-sntl-anchor	Preserve independently verifiable evidence.
+https://github.com/substreambc/sntl-anchor -	Preserve independently verifiable evidence.
 
 #
 
