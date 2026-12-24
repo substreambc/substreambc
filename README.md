@@ -61,6 +61,11 @@ A family of public reference implementations for x402 and A2A rails.
 - [sntl-anchor](https://github.com/substreambc/sntl-anchor) — Preserve independently verifiable evidence.
 - [sntl-receipt](https://github.com/substreambc/sntl-receipt) — Verify receipts offline using independently trusted checkpoints.
 
+
+External monitor: 
+https://github.com/ckentt2571-afk/sntl-monitor
+
+
 #
 
 #### slcutpc@gmail.com
