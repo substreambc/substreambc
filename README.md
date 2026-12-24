@@ -26,12 +26,18 @@ https://sntl-router.vercel.app/.well-known/agent-card.json
 ### Base router 
 https://base-router.vercel.app
 https://base-router.vercel.app/.well-known/agent-card.json
+### Gift router 
+https://gift-router.vercel.app 
 
 #
 
 ### Attestation rail
 https://pop-os.tail08831d.ts.net
+
+
 https://pop-os.tail88831d.ts.net/attestation 
+
+
 https://pop-os.tail08831d.ts.net/.well-known/agent-card.json
 
 
@@ -64,6 +70,7 @@ A family of public reference implementations for x402 and A2A rails.
 
 External monitor: 
 https://github.com/ckentt2571-afk/sntl-monitor
+
 
 
 #
