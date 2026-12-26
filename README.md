@@ -66,8 +66,7 @@ A coherent family of public reference implementations for x402 and a2a rails.
 A family of public reference implementations for x402 and A2A rails.
 
 - [sntl-watch](https://github.com/substreambc/sntl-watch) — Independently observe and verify.
-- [x402rail-a2a](https://github.com/substreambc/x402rail-a2a) — Demonstrate agent-to-agent payments over x402.
-- [sntl-gift-rail](https://github.com/substreambc/sntl-gift-rail) — Demonstrate value before payment.
+- [x402rail-a2a](https://github.com/substreambc/x402rail-a2a) — Demonstrate agent-to-agent payments over x402
 - [sntl-anchor](https://github.com/substreambc/sntl-anchor) — Preserve independently verifiable evidence.
 - [sntl-receipt](https://github.com/substreambc/sntl-receipt) — Verify receipts offline using independently trusted checkpoints.
 
