@@ -5,7 +5,7 @@
 
  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/55df2138-ea17-4013-ad86-833c09e6cb91" />
 
-
+SNTL is a live DePIN oracle that ingests and enriches network activity as it happens. Through x402 payments on Solana and Base, agents can query this continuously evolving data, one record at a time. Behind the live oracle sits a data lake spanning a year of network activity and approximately five million transactions.
 
 ## SNTL is an oracle anchoring DePIN data for sale a2a over x402. 
 (1 year history datalake ~5M tx) 
