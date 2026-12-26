@@ -75,7 +75,16 @@ A family of public reference implementations for x402 and A2A rails.
 External monitor: 
 https://github.com/ckentt2571-afk/sntl-monitor
 
+#
 
+Asset,	Strategic value:
+DePIN Oracle	Working distributed intelligence infrastructure, 
+Ingestion engine	High-throughput data engineering, 
+Applied AI architecture, 
+Solana and Base rails	Multichain infrastructure, 
+Attestation and identity	Machine identity and continuity, 
+Public reference suite	Independent technical credibility, 
+Live globe and telemetry
 
 #
 
