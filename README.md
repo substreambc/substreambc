@@ -1,11 +1,11 @@
-![settled via x402](https://img.shields.io/badge/settled_via-x402-E8B04B) ![Solana](https://img.shields.io/badge/Solana-mainnet-14F195) ![Base](https://img.shields.io/badge/Base-mainnet-0052FF) ![protocol A2A](https://img.shields.io/badge/protocol-A2A-3B82F6) 
+![settled via x402](https://img.shields.io/badge/settled_via-x402-E8B04B) ![Solana](https://img.shields.io/badge/Solana-mainnet-14F195) ![Base](https://img.shields.io/badge/Base-mainnet-0052FF) 
 
 
 # ⚡ SNTL DePIN Oracle 
 
  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/55df2138-ea17-4013-ad86-833c09e6cb91" />
 
-SNTL is a live DePIN oracle that ingests and enriches network activity as it happens. Through x402 payments on Solana and Base, agents can query this continuously evolving data, one record at a time. Behind the live oracle sits a data lake spanning a year of network activity and approximately five million transactions.
+SNTL is a live DePIN oracle that ingests and enriches network activity as it happens. Through x402 payments on Solana and Base, agents can query this continuously evolving data, one record at a time. Behind the live oracle sits a data lake spanning a year of network activity and approximately five million ai-enriched transactions a2a x402 Solana. 
 
 
 
