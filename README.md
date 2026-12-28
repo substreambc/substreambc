@@ -49,20 +49,12 @@ https://pop-os.tail08831d.ts.net/api/v2/stream
 #
 
 
-A coherent family of public reference implementations for x402 and a2a rails.
+A coherent reference implementation for x402 and a2a rails.
 
 
 
-
-
-## SNTL Reference Implementations
-
-A family of public reference implementations for x402 and A2A rails.
 
 - [sntl-watch](https://github.com/substreambc/sntl-watch) — Independently observe and verify.
-- [x402rail-a2a](https://github.com/substreambc/x402rail-a2a) — Demonstrate agent-to-agent payments over x402
-- [sntl-anchor](https://github.com/substreambc/sntl-anchor) — Preserve independently verifiable evidence.
-- [sntl-receipt](https://github.com/substreambc/sntl-receipt) — Verify receipts offline using independently trusted checkpoints.
 
 
 External monitor: 
@@ -70,16 +62,6 @@ https://github.com/ckentt2571-afk/sntl-monitor
 
 #
 
-Asset,	Strategic value:
-DePIN Oracle	Working distributed intelligence infrastructure, 
-Ingestion engine	High-throughput data engineering, 
-Applied AI architecture, 
-Solana and Base rails	Multichain infrastructure, 
-Attestation and identity	Machine identity and continuity, 
-Public reference suite	Independent technical credibility, 
-Live globe and telemetry
-
-#
 
 #### slcutpc@gmail.com
 #### 385-229-2571 (24/7 Support) 
