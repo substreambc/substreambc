@@ -34,7 +34,7 @@ https://gift-router.vercel.app
 #
 
 ### Attestation rail
-https://pop-os.tail08831d.ts.net
+https://pop-os.tail88831d.ts.net
 
 
 https://pop-os.tail88831d.ts.net/attestation 
