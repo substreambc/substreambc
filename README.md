@@ -49,7 +49,6 @@ https://pop-os.tail08831d.ts.net/api/v2/stream
 #
 
 
-A coherent reference implementation for x402 and a2a rails.
 
 
 
