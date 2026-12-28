@@ -34,12 +34,8 @@ https://gift-router.vercel.app
 #
 
 ### Attestation rail
-https://pop-os.tail08831d.ts.net
-
-
-https://pop-os.tail88831d.ts.net/attestation 
-
-
+https://pop-os.tail08831d.ts.net/attestation 
+### Discovery agent-card
 https://pop-os.tail08831d.ts.net/.well-known/agent-card.json
 
 
